@@ -607,7 +607,7 @@ namespace ConsoleApp4
             }
             catch (ObjectDisposedException e)
             {
-                WriteLog("Ошибка" + endpoint + ": " + e.Message);
+                WriteLog("Закрытие соединения" + endpoint + ": " + e.Message);
             }
             catch (Exception e)
             {
