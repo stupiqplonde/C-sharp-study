@@ -601,13 +601,13 @@ namespace ConsoleApp4
                     }
                 }
             }
-            catch (IOException)
+            catch (IOException e)
             {
-                // Клиент оборвал соединение — это штатная ситуация.
+                WriteLog("Обрыв соединения со стороны клиента" + endpoint + ": " + e.Message);
             }
-            catch (ObjectDisposedException)
+            catch (ObjectDisposedException e)
             {
-                // Соединение закрыли через Stop().
+                WriteLog("Закрытие соединения" + endpoint + ": " + e.Message);
             }
             catch (Exception e)
             {
