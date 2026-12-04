@@ -10,7 +10,7 @@ namespace WindowsFormsApp8
 {
     public partial class Form1 : Form
     {
-        const string WeatherKey = "вставьте_ключ_openweathermap";
+        const string WeatherKey = "31b21179c939b37e25af968fbf080994";
         const string FilmKey = "thewdb";
 
         string lastFilm = "";
